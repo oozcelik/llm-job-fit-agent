@@ -110,9 +110,13 @@ The rubric's concrete closed signals (redirect to a search page, "no longer acce
 
 Exact agreement 39-46%, within one level 86-93%, quadratic kappa 0.23-0.37 for every configuration. Run-to-run consistency (same rating on all repeats): Opus with the rubric 93%, Haiku with the rubric 61%. The agent rated more generously than the tracker. These labels were quick guesses made while searching, so this number mostly measures label noise.
 
-### 3. Worth applying, against the candidate's own yes/no (27 jobs)
+### 3. Worth applying, against the truth (27 jobs)
 
-The candidate labelled 13 jobs first; prompts v3-v5 were written while looking at those. The candidate then labelled 14 more jobs that no prompt was tuned on: that is the honest test.
+The truth here is a yes/no "worth applying" label per job. 13 jobs were labelled first, and prompts v3-v5 were written while looking at those. 14 more jobs were then labelled that no prompt was tuned on: that is the honest test.
+
+![Accuracy vs truth per prompt version, and ROC of v5's must-have coverage](docs/eval_plots.png)
+
+Left: accuracy against the truth for each prompt version, on the 13 tuned-on jobs and the 14 held-out jobs, with 95% bootstrap intervals. v4 rises on the tuned-on jobs and drops on the held-out ones (over-fitting); v5 holds. Right: v5's must-have coverage used as a score; AUC 0.79 means a random truth-yes job scores above a random truth-no job 79% of the time. The plots are made by `python scripts/make_plots.py` from [`docs/worth_applying_scores.csv`](docs/worth_applying_scores.csv), which holds one anonymised row per job (split, truth, each version's answer, v5 coverage) and no job names.
 
 | Prompt (Opus 5.5) | First 13 (tuned on) | 14 held out | All 27 |
 |---|---|---|---|
@@ -125,11 +129,11 @@ The candidate labelled 13 jobs first; prompts v3-v5 were written while looking a
 
 What this shows:
 
-- **A rule stated by the user beats rules inferred from their labels.** v4 was fitted to the first 13 answers and fell to 50% on new jobs (over-fitting). v5 encodes the candidate's own stated rule and held its score on unseen jobs.
+- **A rule stated by the user beats rules inferred from their labels.** v4 was fitted to the first 13 answers and fell to 50% on new jobs (over-fitting). v5 encodes the labeller's own stated rule and held its score on unseen jobs.
 - **Two questions, not one.** "Do I meet the list today?" and "should I apply?" have different answers. A single fit label mixed them, which is why v2 scored at chance.
 - **v5 is the only version whose interval over all 27 jobs lies fully above both baselines.** With 27 jobs the intervals are still wide.
 
-Remaining misses (v5, held out): two jobs the agent rejected that the candidate would apply to (an ML-research engineering role and an applied-AI role), and one it accepted that the candidate would not (an LLM-training role). On the last one the agent's own requirement list does not add up to its total: it counted two "partly met" items as met and padded the list with soft traits that are not must-haves.
+Remaining misses (v5, held out): two jobs the agent rejected where the truth is yes (an ML-research engineering role and an applied-AI role), and one it accepted where the truth is no (an LLM-training role). On the last one the agent's own requirement list does not add up to its total: it counted two "partly met" items as met and padded the list with soft traits that are not must-haves.
 
 ## Next steps
 
@@ -142,7 +146,7 @@ Remaining misses (v5, held out): two jobs the agent rejected that the candidate 
 - [x] Agent loop, tools, strict verdict schema
 - [x] Metrics with bootstrap intervals, paired comparison, report
 - [x] Offline tests with a fake client
-- [x] Real labelled test set (36 Swiss job postings, labels from the candidate's own decisions, page snapshots saved at labelling time)
+- [x] Real labelled test set (36 Swiss job postings, truth labels from real apply or skip decisions, page snapshots saved at labelling time)
 - [x] Runs: prompts v1-v5, Opus vs Haiku, 1-3 repeats (about 610 runs)
 - [x] Error analysis and held-out check
 - [x] Write-up of results and limits
