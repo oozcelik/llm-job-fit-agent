@@ -141,17 +141,6 @@ Remaining misses (v5, held out): two jobs the agent rejected where the truth is 
 - Grow the labelled set (about 90 jobs for +-10 points) and add employer outcomes (interview / rejected) as a second label.
 - A second labelling pass a few weeks later, to measure how consistent the labels themselves are.
 
-## Plan
-
-- [x] Agent loop, tools, strict verdict schema
-- [x] Metrics with bootstrap intervals, paired comparison, report
-- [x] Offline tests with a fake client
-- [x] Real labelled test set (36 Swiss job postings, truth labels from real apply or skip decisions, page snapshots saved at labelling time)
-- [x] Runs: prompts v1-v5, Opus vs Haiku, 1-3 repeats (about 610 runs)
-- [x] Error analysis and held-out check
-- [x] Write-up of results and limits
-- [ ] Coverage computed in code; larger test set; employer outcomes
-
 ## Known limits
 
 - **Label quality.** Fit is a judgment call. The labels are one person's calls, so the score measures agreement with that person, not "truth". Where possible a second labelling pass will measure label noise, which sets the ceiling the agent can reach.
