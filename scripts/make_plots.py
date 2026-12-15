@@ -104,7 +104,7 @@ def main():
     fpr, tpr, auc = roc(coverage, truth)
     ax2.plot([0, 1], [0, 1], color=TEXT2, linestyle="--", linewidth=1.2)
     ax2.text(0.62, 0.55, "chance", color=TEXT2, fontsize=9, rotation=38)
-    ax2.step(fpr, tpr, where="post", color=BLUE, linewidth=2)
+    ax2.plot(fpr, tpr, color=BLUE, linewidth=2)  # ties between yes and no jobs draw as diagonals
     at = coverage >= 0.8
     cut_tpr = (at & (truth == 1)).sum() / truth.sum()
     cut_fpr = (at & (truth == 0)).sum() / (1 - truth).sum()
