@@ -1,0 +1,19 @@
+Northwind Analytics - Careers
+Data Scientist, Measurement & Experimentation (Zurich)
+Posted 3 days ago - Full-time - Permanent
+
+About the role
+You will design and analyse experiments, build statistical models and help product teams make decisions from data.
+
+What you bring (requirements)
+- PhD or MSc in a quantitative field (physics, statistics, computer science)
+- Strong Python and SQL
+- Solid statistics: hypothesis testing, regression, uncertainty estimation
+- 3+ years of hands-on data analysis or applied machine learning
+- Fluent English
+
+Nice to have
+- Experience with A/B testing platforms
+- German
+
+Apply now

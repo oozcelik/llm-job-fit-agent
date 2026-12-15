@@ -1,0 +1,9 @@
+SwissJobsBoard.example - Job ad
+Quantitative Data Analyst - Lucerne Medtech SA - Lucerne
+Posted 41 days ago
+
+Lucerne Medtech SA is looking for a data analyst to build statistical models for clinical device data.
+Requirements: MSc/PhD in a quantitative field, Python, statistics, 2+ years of data analysis, English. German an advantage.
+
+Employer careers page: https://jobs.lucernemedtech.example/positions/qda-2026
+[Apply on employer site]

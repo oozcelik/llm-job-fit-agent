@@ -1,0 +1,14 @@
+Glacier Robotics
+Senior Machine Learning Engineer, Production Systems - Lausanne
+Full-time
+
+Requirements
+- 5+ years building and operating ML systems in production on cloud platforms (AWS or GCP)
+- Kubernetes, Docker, CI/CD for ML (MLflow, Kubeflow or similar)
+- Strong software engineering in Python; experience with distributed training
+- Fluent French and English
+- Experience leading a team of engineers
+
+Nice to have: robotics, C++
+
+[Apply for this job]

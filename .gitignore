@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+results/*.jsonl
+!results/.gitkeep
+# Never commit a real CV or personal data
+data/private/
+
+# Real test set (job ads, profile, personal labels): kept locally, never pushed
+data/real/*
+!data/real/README.md

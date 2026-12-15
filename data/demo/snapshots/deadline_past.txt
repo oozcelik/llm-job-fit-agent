@@ -1,0 +1,12 @@
+Federal Institute of Applied Physics (FIAP)
+Scientific Software Engineer - Simulation Group (Bern)
+Application deadline: 30 November 2026
+Permanent position, 100%
+
+Requirements
+- MSc or PhD in physics, computer science or similar
+- 3+ years of scientific programming in C++ and Python
+- Experience with Monte Carlo simulation (Geant4 or similar)
+- English; German or French is an advantage
+
+How to apply: send your CV through the online portal.

@@ -1,0 +1,20 @@
+SAMPLE CANDIDATE PROFILE (fictional, for the demo test set)
+
+Dr. Alex Sample - Zurich, Switzerland - Swiss work permit (C)
+Languages: English (fluent), German (basic, A2)
+
+Summary
+Experimental particle physicist with 8 years of research in large international collaborations. Builds data analysis pipelines on very large datasets, statistical modelling, and machine learning for classification.
+
+Experience
+- Research Scientist, a large physics laboratory (2019-present)
+  * Led a precision measurement end to end: data selection, calibration, systematic uncertainties, publication.
+  * Built multivariate classifiers (gradient-boosted decision trees, XGBoost, small neural networks) to separate signal from background; 5+ years of applied ML.
+  * Wrote and maintained C++ and Python code in a large shared codebase with GitLab CI; deployed a calibration into the production software stack.
+  * Monte Carlo detector simulation (Geant4).
+- PhD in Physics (2014-2019): statistical analysis, likelihood fits, unfolding.
+
+Skills
+Python (NumPy, pandas, scikit-learn, PyTorch basics), C++, ROOT, SQL (basic), Git, GitLab CI, Linux, batch computing on large clusters, statistics (likelihood fits, bootstrap, hypothesis testing), technical writing and talks.
+
+Not in profile: production cloud deployment (AWS/GCP), Kubernetes, frontend development, CUDA kernel programming, people management, French or fluent German.
